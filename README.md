@@ -24,9 +24,15 @@ It can listen to your voice, recognize speech, and respond using text-to-speech.
  Project Structure
 VOICE-ASSISTANT/
 │
+
 ├── text_to_speech.py
+
 ├── voice_assistant.py
+
 ├── voice_email_assistant.py
+
 ├── requirements.txt
+
 ├── README.md
+
 └── .gitignore
